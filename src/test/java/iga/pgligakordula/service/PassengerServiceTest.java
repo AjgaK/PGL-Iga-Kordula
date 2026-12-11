@@ -5,7 +5,6 @@ import iga.pgligakordula.dto.PassengerResponse;
 import iga.pgligakordula.exception.NotFoundException;
 import iga.pgligakordula.model.Passenger;
 import iga.pgligakordula.repository.PassengerRepository;
-import iga.pgligakordula.repository.ReservationRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -27,8 +26,6 @@ class PassengerServiceTest {
 
     @Mock
     private PassengerRepository passengerRepository;
-    @Mock
-    private ReservationRepository reservationRepository;
     @InjectMocks
     private PassengerService passengerService;
     private Passenger passenger;
