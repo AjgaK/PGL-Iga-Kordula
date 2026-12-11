@@ -1,0 +1,51 @@
+POST http://localhost:8080/flights
+Content-Type: application/json
+
+{
+  "departurePlace": "WAW",
+  "arrivalPlace": "LHR",
+  "durationMinutes": 165,
+  "departureTime": "2027-06-15T10:30:00",
+  "flightNumber": "LO281",
+  "flightType": "ONE_WAY",
+  "totalSeats": 180
+}
+
+### Create reservation
+POST http://localhost:8080/reservations
+Content-Type: application/json
+
+{
+  "flightId": 2,
+  "passengerId": 5,
+  "seatNumber": "12A"
+}
+
+### Try booking the same seat again
+POST http://localhost:8080/reservations
+Content-Type: application/json
+
+{
+  "flightId": 2,
+  "passengerId": 5,
+  "seatNumber": "12A"
+}
+
+### Get all reservations
+GET http://localhost:8080/reservations
+
+### Get reservation by ID
+GET http://localhost:8080/reservations/1
+
+### Update reservation
+PUT http://localhost:8080/reservations/1
+Content-Type: application/json
+
+{
+  "flightId": 2,
+  "passengerId": 5,
+  "seatNumber": "12B"
+}
+
+### Delete reservation
+DELETE http://localhost:8080/reservations/1

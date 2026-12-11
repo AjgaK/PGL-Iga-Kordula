@@ -1,0 +1,33 @@
+### Create passenger
+POST http://localhost:8080/passengers
+Content-Type: application/json
+
+{
+  "firstName": "Anna",
+  "lastName": "Kowalska",
+  "email": "anna@examdple.com",
+  "phoneNumber": "+48500100200"
+}
+
+### Get all passengers
+GET http://localhost:8080/passengers
+
+### Get passenger by ID
+GET http://localhost:8080/passengers/1
+
+### Update passenger
+PUT http://localhost:8080/passengers/1
+Content-Type: application/json
+
+{
+  "firstName": "Anna",
+  "lastName": "Nowak",
+  "email": "anna@example.com",
+  "phoneNumber": "+48500100200"
+}
+
+### Delete passenger
+DELETE http://localhost:8080/passengers/1
+
+### Get nonexistent passenger
+GET http://localhost:8080/passengers/99999

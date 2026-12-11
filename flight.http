@@ -1,0 +1,36 @@
+### Create flight
+POST http://localhost:8080/flights
+Content-Type: application/json
+
+{
+  "departurePlace": "WAW",
+  "arrivalPlace": "LHR",
+  "durationMinutes": 165,
+  "departureTime": "2027-06-15T10:30:00",
+  "flightNumber": "LO281",
+  "flightType": "ONE_WAY",
+  "totalSeats": 180
+}
+
+### Get all flights
+GET http://localhost:8080/flights
+
+### Get flight by ID
+GET http://localhost:8080/flights/1
+
+### Update flight
+PUT http://localhost:8080/flights/1
+Content-Type: application/json
+
+{
+  "departurePlace": "WAW",
+  "arrivalPlace": "LHR",
+  "durationMinutes": 170,
+  "departureTime": "2027-06-15T12:30:00",
+  "flightNumber": "LO281",
+  "flightType": "ONE_WAY",
+  "totalSeats": 180
+}
+
+### Delete flight
+DELETE http://localhost:8080/flights/1
