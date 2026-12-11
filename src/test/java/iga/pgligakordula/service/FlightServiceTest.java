@@ -7,7 +7,6 @@ import iga.pgligakordula.exception.NotFoundException;
 import iga.pgligakordula.model.Flight;
 import iga.pgligakordula.model.FlightType;
 import iga.pgligakordula.repository.FlightRepository;
-import iga.pgligakordula.repository.ReservationRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -29,8 +28,6 @@ class FlightServiceTest {
 
     @Mock
     private FlightRepository flightRepository;
-    @Mock
-    private ReservationRepository reservationRepository;
     @InjectMocks
     private FlightService flightService;
     private Flight flight;
